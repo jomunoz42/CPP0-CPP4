@@ -15,7 +15,6 @@ class Animal
     public:
 
         Animal();
-        Animal(std::string);
         Animal(const Animal& obj);
         Animal& operator=(const Animal& obj);
         virtual ~Animal();

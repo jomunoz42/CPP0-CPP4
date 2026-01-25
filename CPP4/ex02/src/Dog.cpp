@@ -10,16 +10,7 @@ Dog::Dog() : Animal()
     brain->sayFirstIdeia();
 }
 
-Dog::Dog(std::string str) : Animal()
-{
-    std::cout << "Dog string constructor called" << std::endl;
-    (void)str;
-    type = "Dog";
-    brain = new Brain("I am a " + type + " bruh...");
-    brain->sayFirstIdeia();
-}
-
-Dog::Dog(const Dog& obj)
+Dog::Dog(const Dog& obj) : Animal(obj)
 {
     std::cout << "Dog copy constructor called" << std::endl;
     this->type = obj.type;
@@ -32,7 +23,7 @@ Dog& Dog::operator=(const Dog& obj)
 
     if (this != &obj)
     {
-        this->type = obj.type;
+        Animal::operator=(obj);
         delete this->brain;
         brain = new Brain(*(obj.brain));
     }

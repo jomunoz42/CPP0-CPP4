@@ -18,9 +18,9 @@ int main(void)
         std::cout << i << ":\n";
 
         if (i < nbr / 2)
-            animals[i] = new Dog("Dog");
+            animals[i] = new Dog();
         else
-            animals[i] = new Cat("Cat");
+            animals[i] = new Cat();
         i++;
         std::cout << "\n";
     }

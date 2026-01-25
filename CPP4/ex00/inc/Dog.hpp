@@ -1,6 +1,6 @@
 
-#ifndef DOG_H
-# define DOG_H
+#ifndef DOG_HPP
+# define DOG_HPP
 
 #include <iostream>
 #include <string>
@@ -12,7 +12,6 @@ class Dog : public Animal
     public:
 
         Dog();
-        Dog(std::string);
         Dog(const Dog& obj);
         Dog& operator=(const Dog& obj);
         ~Dog();

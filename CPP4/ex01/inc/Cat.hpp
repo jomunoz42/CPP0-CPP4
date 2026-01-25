@@ -16,7 +16,6 @@ class Cat : public Animal
     public:
 
         Cat();
-        Cat(std::string);
         Cat(const Cat& obj);
         Cat& operator=(const Cat& obj);
         ~Cat();

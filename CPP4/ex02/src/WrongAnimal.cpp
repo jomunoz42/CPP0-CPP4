@@ -7,22 +7,10 @@ WrongAnimal::WrongAnimal() : type()
     std::cout << "WrongAnimal default constructor called" << std::endl;
 }
 
-WrongAnimal::WrongAnimal(std::string str)
-{
-    (void)str;
-    type = "Cow";
-    std::cout << "WrongAnimal string constructor called" << std::endl;
-}
-
 WrongAnimal::WrongAnimal(const WrongAnimal& obj)
 {
     std::cout << "WrongAnimal copy constructor called" << std::endl;
     this->type = obj.type;
-}
-
-WrongAnimal:: ~WrongAnimal()
-{
-        std::cout << "WrongAnimal default destructor called" << std::endl;
 }
 
 WrongAnimal& WrongAnimal::operator=(const WrongAnimal& obj)
@@ -32,6 +20,11 @@ WrongAnimal& WrongAnimal::operator=(const WrongAnimal& obj)
     if (this != &obj)
         this->type = obj.type;
     return (*this);
+}
+
+WrongAnimal:: ~WrongAnimal()
+{
+    std::cout << "WrongAnimal default destructor called" << std::endl;
 }
 
 void WrongAnimal::makeSound() const

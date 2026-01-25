@@ -1,6 +1,6 @@
 
-#ifndef WRONGANIMAL_H
-# define WRONGANIMAL_H
+#ifndef WRONGANIMAL_HPP
+# define WRONGANIMAL_HPP
 
 #include <iostream>
 #include <string>
@@ -15,10 +15,9 @@ class WrongAnimal
     public:
 
         WrongAnimal();
-        WrongAnimal(std::string);
         WrongAnimal(const WrongAnimal& obj);
         WrongAnimal& operator=(const WrongAnimal& obj);
-        ~WrongAnimal();
+        virtual ~WrongAnimal();
 
         void            makeSound() const;
 

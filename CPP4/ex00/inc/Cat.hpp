@@ -1,6 +1,6 @@
 
-#ifndef CAT_H
-# define CAT_H
+#ifndef CAT_HPP
+# define CAT_HPP
 
 #include <iostream>
 #include <string>
@@ -12,7 +12,6 @@ class Cat : public Animal
     public:
 
         Cat();
-        Cat(std::string);
         Cat(const Cat& obj);
         Cat& operator=(const Cat& obj);
         ~Cat();

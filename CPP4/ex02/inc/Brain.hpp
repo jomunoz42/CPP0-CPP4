@@ -13,7 +13,6 @@ class Brain
 
     public:
 
-        Brain();
         Brain(std::string);
         Brain(const Brain& obj);
         Brain& operator=(const Brain& obj);

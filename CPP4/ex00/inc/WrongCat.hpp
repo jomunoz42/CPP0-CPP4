@@ -1,6 +1,6 @@
 
-#ifndef WRONGCAT_H
-# define WRONGCAT_H
+#ifndef WRONGCAT_HPP
+# define WRONGCAT_HPP
 
 #include <iostream>
 #include <string>
@@ -12,7 +12,6 @@ class WrongCat : public WrongAnimal
     public:
 
         WrongCat();
-        WrongCat(std::string);
         WrongCat(const WrongCat& obj);
         WrongCat& operator=(const WrongCat& obj);
         ~WrongCat();

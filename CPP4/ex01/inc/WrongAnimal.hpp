@@ -14,7 +14,6 @@ class WrongAnimal
     public:
 
         WrongAnimal();
-        WrongAnimal(std::string);
         WrongAnimal(const WrongAnimal& obj);
         WrongAnimal& operator=(const WrongAnimal& obj);
         ~WrongAnimal();

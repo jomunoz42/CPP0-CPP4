@@ -16,7 +16,6 @@ class Dog : public Animal
     public:
 
         Dog();
-        Dog(std::string);
         Dog(const Dog& obj);
         Dog& operator=(const Dog& obj);
         ~Dog();

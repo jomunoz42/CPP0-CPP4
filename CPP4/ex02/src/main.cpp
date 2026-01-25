@@ -18,9 +18,9 @@ int main(void)
         std::cout << i << ":\n";
 
         if (i < nbr / 2)
-            animals[i] = new Dog("Dog");
+            animals[i] = new Dog();
         else
-            animals[i] = new Cat("Cat");
+            animals[i] = new Cat();
         i++;
         std::cout << "\n";
     }
@@ -47,7 +47,6 @@ int main(void)
 
     std::cout << "\n";
 
-    std::cout << "\n--->  PROOF OF SAME BEHAVIOUR" << std::endl;
     std::cout << "\n--->  COMMENT PREVIOUS MAIN AND UNCOMMENT NEXT\n\n";
 
     // Animal error;
